@@ -274,7 +274,7 @@ footer{text-align:center;color:var(--mut);padding:2rem 1rem;border-top:1px solid
       <h2>Fale com a CAT</h2>
       <p class="lead">Quer receber o drone na sua empresa, virar parceiro ou levar a solução para a sua cidade? Escreva para a gente.</p>
       <div class="mail">
-        <a class="btn main" href="mailto:cattecno@hotmail.com">cattecno@hotmail.com</a>
+        <a class="btn main" href="mailto:cattecnocorp@gmail.com">cattecnocorp@gmail.com</a>
         <button class="btn alt" id="copy">Copiar e-mail</button>
       </div>
       <div class="sec"><h3>Como podemos ajudar</h3>
@@ -296,7 +296,7 @@ footer{text-align:center;color:var(--mut);padding:2rem 1rem;border-top:1px solid
   </div>
 </section>
 </main>
-<footer>CAT – Corporação Ambiental e Tecnológica · Inovação que preserva o amanhã. <a href="mailto:cattecno@hotmail.com">cattecno@hotmail.com</a></footer>
+<footer>CAT – Corporação Ambiental e Tecnológica · Inovação que preserva o amanhã. <a href="mailto:cattecnocorp@gmail.com">cattecnocorp@gmail.com</a></footer>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -372,14 +372,14 @@ drawRank();
 /* contato */
 $('#copy').onclick=async e=>{
   const b=e.currentTarget;
-  try{await navigator.clipboard.writeText('cattecno@hotmail.com');b.textContent='E-mail copiado!'}
-  catch(_){b.textContent='cattecno@hotmail.com'}
+  try{await navigator.clipboard.writeText('cattecnocorp@gmail.com');b.textContent='E-mail copiado!'}
+  catch(_){b.textContent='cattecnocorp@gmail.com'}
   setTimeout(()=>b.textContent='Copiar e-mail',2200);
 };
 $('#send').onclick=()=>{
   const n=$('#fn').value.trim(),e=$('#fe').value.trim(),m=$('#fm').value.trim();
   const body='Nome: '+n+'\nEmpresa: '+e+'\n\n'+m;
-  location.href='mailto:cattecno@hotmail.com?subject='+encodeURIComponent('Contato pelo site da CAT')+'&body='+encodeURIComponent(body);
+  location.href='mailto:cattecnocorp@gmail.com?subject='+encodeURIComponent('Contato pelo site da CAT')+'&body='+encodeURIComponent(body);
 };
 </script>
 </body>
